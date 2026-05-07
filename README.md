@@ -1,5 +1,3 @@
-# CoT Experiments
-
 This repository contains experiments for studying stability of multi-step reasoning in two settings:
 
 - `training-linear-self-attention-model/`: small PyTorch experiments for training linear attention models on synthetic weight-prediction tasks.
